@@ -1,0 +1,31 @@
+% VEÍCULOS (Nome, Capacidade em kg, Tipo, Autonomia em km)
+veiculo(v1, 1000, comum, 300).
+veiculo(v2, 800, refrigerado, 200).
+veiculo(v3, 2000, comum, 500).
+veiculo(v4, 1500, perigoso, 400).
+veiculo(v5, 600, comum, 150).
+
+% MOTORISTAS (Nome, Licenças, Turnos Disponíveis)
+motorista(joao, [comum], [manha, tarde]).
+motorista(maria, [comum, refrigerado], [manha, tarde]).
+motorista(carlos, [comum, perigoso], [noite]).
+motorista(ana, [comum], [tarde]).
+motorista(ricardo, [comum, refrigerado, perigoso], [manha, tarde, noite]).
+
+% PEDIDOS (Nome, Peso em kg, Tipo, Distância em km, Janela de Turnos)
+pedido(p1, 400, comum, 50, [manha, tarde]).
+pedido(p2, 700, refrigerado, 120, [manha]).
+pedido(p3, 1500, comum, 350, [tarde]).
+pedido(p4, 900, perigoso, 200, [noite]).
+pedido(p5, 500, comum, 80, [tarde, noite]).
+pedido(p6, 300, refrigerado, 150, [manha, tarde]).
+
+% PEDIDOS DE TESTE DE FALHA 
+% P7: Falha por Peso (3000kg > Max 2000kg)
+pedido(p7, 3000, comum, 50, [manha]).
+% P8: Falha por Licença (tipo criogenico não existe)
+pedido(p8, 100, criogenico, 50, [tarde]).
+
+% OCUPAÇÕES ATUAIS (Recurso, Turno)
+ocupado(v1, manha).
+ocupado(maria, manha).

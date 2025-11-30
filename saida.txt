@@ -1,0 +1,8 @@
+Pedido p1: SUCESSO: Alocada a v1 com motorista ana no turno tarde (Custo/Distância: 50 km)
+Pedido p2: SUCESSO: Alocada a v2 com motorista ricardo no turno manha (Custo/Distância: 120 km)
+Pedido p3: SUCESSO: Alocada a v3 com motorista ana no turno tarde (Custo/Distância: 350 km)
+Pedido p4: SUCESSO: Alocada a v1 com motorista carlos no turno noite (Custo/Distância: 200 km)
+Pedido p5: SUCESSO: Alocada a v1 com motorista ana no turno tarde (Custo/Distância: 80 km)
+Pedido p6: SUCESSO: Alocada a v1 com motorista maria no turno tarde (Custo/Distância: 150 km)
+Pedido p7: FALHA: Veículo - peso_excedido (Atual: 2000 | Requerido: 3000). Sugestão: Reduza o peso da carga ou utilize veículo com maior capacidade.
+Pedido p8: FALHA: Motorista/Licença - licenca_nao_disponivel (Carga: criogenico). Sugestão: Nenhum motorista possui a licença para tipo "criogenico".
